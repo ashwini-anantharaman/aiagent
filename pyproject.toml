@@ -1,0 +1,17 @@
+[project]
+name = "drift-detector"
+version = "0.1.0"
+description = "Cross-repo API contract drift detector"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.0.0",
+]
+
+[tool.vercel]
+entrypoint = "web.server:app"
+
+[tool.vercel.scripts]
+build = "cd web/ui && npm ci && npm run build"
