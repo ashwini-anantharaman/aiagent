@@ -1,0 +1,7 @@
+{
+  "name": "demo-frontend",
+  "private": true,
+  "scripts": {
+    "test": "node -e \"require('./ProfileCard'); console.log('ok')\""
+  }
+}

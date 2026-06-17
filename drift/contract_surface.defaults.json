@@ -1,0 +1,11 @@
+"""Default contract-surface glob overrides (optional).
+
+Copy to contract_surface.local.json and adjust per repo pair.
+Keys merge with built-in defaults in ContractSurfaceConfig.from_json().
+"""
+
+{
+  "producer_include": [],
+  "consumer_patterns": [],
+  "exclude_patterns": []
+}

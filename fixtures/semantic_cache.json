@@ -1,0 +1,10 @@
+[
+  {
+    "description": "Backend renamed user_id to uid; frontend still reads user_id",
+    "change_type": "other",
+    "affected_fields": ["user_id"],
+    "confidence": 0.42,
+    "evidence": "Field rename detected deterministically; semantic layer defers to Layer 1",
+    "auto_act": false
+  }
+]

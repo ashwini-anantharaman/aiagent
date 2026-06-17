@@ -1,0 +1,281 @@
+{
+  "started_at": "2026-06-16T04:02:16.591946+00:00",
+  "threshold": 0.75,
+  "candidates_run": 10,
+  "total_semantic_flags": 15,
+  "above_threshold": 7,
+  "below_threshold": 8,
+  "cases": [
+    {
+      "repo": "posthog",
+      "commit": "30813dc1",
+      "diff_chars": 2180,
+      "rename_fields": [],
+      "semantic_flags": [
+        {
+          "description": "The change introduces a new error type (QueryError) for handling cases where a team cannot be found, which alters the expected error handling behavior in the API.",
+          "change_type": "other",
+          "affected_fields": [
+            "team_id"
+          ],
+          "confidence": 0.8,
+          "evidence": "The previous implementation raised a ValueError when the team was not found, while the new implementation raises a QueryError.",
+          "auto_act": true
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "ea1a4040",
+      "diff_chars": 8331,
+      "rename_fields": [],
+      "semantic_flags": [
+        {
+          "description": "The removal of the COHORT_CALCULATION_HISTORY feature flag may affect the access control logic for the cohort calculation history, which was previously dependent on this flag.",
+          "change_type": "other",
+          "affected_fields": [
+            "hasCalculationHistoryAccess"
+          ],
+          "confidence": 0.9,
+          "evidence": "The logic that checks for hasCalculationHistoryAccess based on the COHORT_CALCULATION_HISTORY feature flag has been removed, which could lead to unauthorized access to the cohort calculation history.",
+          "auto_act": true
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "be8d5af7",
+      "diff_chars": 10423,
+      "rename_fields": [],
+      "semantic_flags": [
+        {
+          "description": "The removal of the feature flag 'SCHEDULE_FEATURE_FLAG_VARIANTS_UPDATE' may affect the availability of certain operations related to updating variants in the frontend, which could lead to unexpected behavior if the frontend assumes this flag is still present.",
+          "change_type": "other",
+          "affected_fields": [
+            "FEATURE_FLAGS.SCHEDULE_FEATURE_FLAG_VARIANTS_UPDATE"
+          ],
+          "confidence": 0.8,
+          "evidence": "The frontend code checks for the presence of this feature flag to determine if 'UpdateVariants' is an available option, which is now removed.",
+          "auto_act": true
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "57f74c7e",
+      "diff_chars": 27138,
+      "rename_fields": [],
+      "semantic_flags": [
+        {
+          "description": "The introduction of the KAFKA_FLAGS_CACHE_INVALIDATION topic indicates a new mechanism for cache invalidation that may not have been previously accounted for in the frontend, potentially leading to mismatches in how cache invalidation is handled.",
+          "change_type": "other",
+          "affected_fields": [
+            "KAFKA_FLAGS_CACHE_INVALIDATION"
+          ],
+          "confidence": 0.8,
+          "evidence": "New topic KAFKA_FLAGS_CACHE_INVALIDATION added for cache invalidation messages.",
+          "auto_act": true
+        },
+        {
+          "description": "The dual-write mechanism introduces a new flow where the Kafka producer is used for cache invalidation, which may not be reflected in the frontend logic that handles feature flags.",
+          "change_type": "other",
+          "affected_fields": [
+            "DUAL_WRITE_FLAG"
+          ],
+          "confidence": 0.7,
+          "evidence": "New dual-write mechanism introduced for flags cache invalidation.",
+          "auto_act": false
+        },
+        {
+          "description": "The handling of None as a return value in the _kafka_dual_write_enabled function indicates a change in how feature flags are evaluated, which may not be reflected in the frontend's expectations of boolean values.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "feature_enabled return value"
+          ],
+          "confidence": 0.6,
+          "evidence": "The function _kafka_dual_write_enabled now accounts for None as a valid return type.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 2
+    },
+    {
+      "repo": "posthog",
+      "commit": "13c0f73b",
+      "diff_chars": 35931,
+      "rename_fields": [],
+      "semantic_flags": [
+        {
+          "description": "The addition of the 'getDistinctIdName' function as a prop to 'PropertyValueComponent' and other components indicates a change in how distinct IDs are resolved to display names, which may affect the expected output format.",
+          "change_type": "other",
+          "affected_fields": [
+            "getDistinctIdName"
+          ],
+          "confidence": 0.8,
+          "evidence": "The function 'getDistinctIdName' is now required to resolve distinct IDs, which alters the expected behavior of the component.",
+          "auto_act": true
+        },
+        {
+          "description": "The handling of property values in 'summarizeProperties' has changed to include a new resolution logic for distinct IDs, which may affect how values are displayed.",
+          "change_type": "other",
+          "affected_fields": [
+            "property.value"
+          ],
+          "confidence": 0.7,
+          "evidence": "The introduction of the 'resolveValue' function changes how property values are processed, particularly for distinct IDs.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 1
+    },
+    {
+      "repo": "appwrite",
+      "commit": "c38a4994",
+      "diff_chars": 21600,
+      "rename_fields": [
+        "version",
+        "reference",
+        "url",
+        "reference",
+        "source",
+        "time"
+      ],
+      "semantic_flags": [
+        {
+          "description": "The 'user' field in the connected payload has changed from potentially being a user object to a sanitized user object, which may have different properties or structure.",
+          "change_type": "other",
+          "affected_fields": [
+            "user"
+          ],
+          "confidence": 0.8,
+          "evidence": "Changed from 'user' => $user to 'user' => $sanitizedUser",
+          "auto_act": true
+        },
+        {
+          "description": "The 'teamId' parameter in the updateStats function has been changed from requiring a string payload to being nullable, which may affect how the function is called and its behavior.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "teamId"
+          ],
+          "confidence": 0.7,
+          "evidence": "Changed from 'string $teamId' to '?string $teamId'",
+          "auto_act": false
+        },
+        {
+          "description": "The logic for decrementing the 'connectionsTotal' stat has been modified to check if 'projectId' is not empty, which may lead to different behavior when a projectId is not set.",
+          "change_type": "other",
+          "affected_fields": [
+            "connectionsTotal"
+          ],
+          "confidence": 0.6,
+          "evidence": "Added check for !empty($projectId) before decrementing connectionsTotal",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 2
+    },
+    {
+      "repo": "appwrite",
+      "commit": "c6314d52",
+      "diff_chars": 29251,
+      "rename_fields": [
+        "version",
+        "reference",
+        "url",
+        "reference",
+        "source",
+        "time"
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "81a20a51",
+      "diff_chars": 2608,
+      "rename_fields": [
+        "version",
+        "reference",
+        "url",
+        "reference",
+        "source",
+        "time"
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "6e581014",
+      "diff_chars": 3448,
+      "rename_fields": [],
+      "semantic_flags": [
+        {
+          "description": "The comment change clarifies that omitting providerRepositoryId (null) on a connected function preserves existing VCS values, which may imply a change in understanding of the behavior when providerRepositoryId is null.",
+          "change_type": "other",
+          "affected_fields": [
+            "providerRepositoryId"
+          ],
+          "confidence": 0.7,
+          "evidence": "The original comment suggested a more ambiguous interpretation of the behavior, while the new comment explicitly states the condition and its effect.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 0,
+      "below_threshold": 1
+    },
+    {
+      "repo": "appwrite",
+      "commit": "a553db94",
+      "diff_chars": 14012,
+      "rename_fields": [],
+      "semantic_flags": [
+        {
+          "description": "The logic for handling 'providerRepositoryId' has changed to preserve existing values when it is omitted, which may affect the expected behavior of the API when this field is null.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "providerRepositoryId"
+          ],
+          "confidence": 0.8,
+          "evidence": "If providerRepositoryId is omitted (null) and function is already connected, preserve existing VCS values.",
+          "auto_act": true
+        },
+        {
+          "description": "The handling of the 'providerBranch' and 'providerRootDirectory' fields has changed to use existing values if they are not provided, which may alter the expected state of these fields in the API response.",
+          "change_type": "default",
+          "affected_fields": [
+            "providerBranch",
+            "providerRootDirectory"
+          ],
+          "confidence": 0.7,
+          "evidence": "providerBranch = $providerBranch ?: $function->getAttribute('providerBranch', '');",
+          "auto_act": false
+        },
+        {
+          "description": "The logic for determining if a function is connected has changed, which may affect how the API interprets the connection state of a function.",
+          "change_type": "other",
+          "affected_fields": [
+            "isConnected"
+          ],
+          "confidence": 0.6,
+          "evidence": "The isConnected variable is now determined by checking if providerRepositoryId is not empty.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 2
+    }
+  ],
+  "note": "False-positive rate requires manual labeling of each flag. Automated FP count is NOT inferred here."
+}

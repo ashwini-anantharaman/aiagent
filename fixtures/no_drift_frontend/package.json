@@ -1,0 +1,7 @@
+{
+  "name": "no-drift-frontend",
+  "private": true,
+  "scripts": {
+    "test": "node -e \"require('./ItemView'); console.log('ok')\""
+  }
+}

@@ -1,0 +1,16 @@
+# backend_url_or_path | frontend_url_or_path | label
+# --- Local ground-truth fixture (known rename drift) ---
+fixtures/backend|fixtures/frontend|demo-user-id-rename
+
+# --- Real public repo pairs (separate backend + client/SDK) ---
+# Suggested for approval; cloned shallow (depth=200) for eval
+https://github.com/PostHog/posthog.git|https://github.com/PostHog/posthog-js.git|posthog
+https://github.com/appwrite/appwrite.git|https://github.com/appwrite/sdk-for-web.git|appwrite
+https://github.com/medusajs/medusa.git|https://github.com/medusajs/medusa-js.git|medusa
+https://github.com/meilisearch/meilisearch.git|https://github.com/meilisearch/meilisearch-js.git|meilisearch
+https://github.com/parse-community/parse-server.git|https://github.com/parse-community/Parse-SDK-JS.git|parse
+https://github.com/pocketbase/pocketbase.git|https://github.com/pocketbase/js-sdk.git|pocketbase
+https://github.com/tailscale/tailscale.git|https://github.com/tailscale/tailscale-client-js.git|tailscale
+https://github.com/gotify/server.git|https://github.com/gotify/gotify-ui.git|gotify
+https://github.com/directus/directus.git|https://github.com/directus/sdk.git|directus
+https://github.com/supabase/postgrest.git|https://github.com/supabase/supabase-js.git|supabase-postgrest

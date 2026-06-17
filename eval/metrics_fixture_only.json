@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-06-16T03:53:45.022312+00:00",
+  "repo_pairs": [
+    "demo-user-id-rename"
+  ],
+  "metrics": {
+    "commits_scanned": 1,
+    "field_change_events": 1,
+    "ground_truth_drift_cases": 1,
+    "true_positives": 1,
+    "false_negatives": 0,
+    "false_positives": 0,
+    "true_negatives_no_action_needed": 0,
+    "rename_precision": 1.0,
+    "rename_recall": 1.0,
+    "detector_consumer_flags_total": 1
+  },
+  "events": [
+    {
+      "repo_label": "demo-user-id-rename",
+      "commit": "573bb9a7",
+      "file_path": "api.py",
+      "old_name": "user_id",
+      "new_name": "uid",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 1
+    }
+  ],
+  "errors": []
+}

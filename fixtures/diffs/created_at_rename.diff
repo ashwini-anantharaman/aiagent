@@ -1,0 +1,12 @@
+diff --git a/schemas/event.py b/schemas/event.py
+index abc1234..def5678 100644
+--- a/schemas/event.py
++++ b/schemas/event.py
+@@ -10,7 +10,7 @@ class EventSchema:
+     def to_dict(self):
+         return {
+             "id": self.id,
+-            "created_at": self.created_at,
++            "createdAt": self.created_at,
+             "updated_at": self.updated_at,
+         }

@@ -1,0 +1,2368 @@
+{
+  "started_at": "2026-06-16T03:53:46.179829+00:00",
+  "repo_pairs": [
+    "demo-user-id-rename",
+    "posthog",
+    "appwrite",
+    "medusa",
+    "meilisearch",
+    "parse",
+    "pocketbase",
+    "tailscale",
+    "gotify",
+    "directus",
+    "supabase-postgrest"
+  ],
+  "metrics": {
+    "commits_scanned": 40,
+    "field_change_events": 232,
+    "ground_truth_drift_cases": 174,
+    "true_positives": 174,
+    "false_negatives": 0,
+    "false_positives": 0,
+    "true_negatives_no_action_needed": 58,
+    "rename_precision": 1.0,
+    "rename_recall": 1.0,
+    "detector_consumer_flags_total": 174
+  },
+  "events": [
+    {
+      "repo_label": "demo-user-id-rename",
+      "commit": "573bb9a7",
+      "file_path": "api.py",
+      "old_name": "user_id",
+      "new_name": "uid",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 1
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "ae7a1bac",
+      "file_path": "products/metrics/backend/metric_query_runner.py",
+      "old_name": "time",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 299
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "ae7a1bac",
+      "file_path": "products/metrics/backend/metric_query_runner.py",
+      "old_name": "value",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 3063
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "ae7a1bac",
+      "file_path": "products/metrics/backend/metric_query_runner.py",
+      "old_name": "labels",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 8
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "ae7a1bac",
+      "file_path": "products/metrics/backend/tests/test_metric_query_runner.py",
+      "old_name": "clauses",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 4
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "1506106e",
+      "file_path": "posthog/management/commands/backfill_personless_distinct_ids.py",
+      "old_name": "team_id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 4
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "1506106e",
+      "file_path": "posthog/management/commands/backfill_personless_distinct_ids.py",
+      "old_name": "max_execution_time",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "1506106e",
+      "file_path": "posthog/management/commands/backfill_personless_distinct_ids.py",
+      "old_name": "shard_count",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "1506106e",
+      "file_path": "posthog/management/commands/backfill_personless_distinct_ids.py",
+      "old_name": "shard_num",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "1506106e",
+      "file_path": "posthog/management/commands/delete_persons_with_no_distinct_ids.py",
+      "old_name": "team_id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 4
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "1506106e",
+      "file_path": "posthog/management/commands/delete_persons_with_no_distinct_ids.py",
+      "old_name": "max_delete",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "c68af92e",
+      "file_path": "products/metrics/backend/metric_query_runner.py",
+      "old_name": "time",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 299
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "c68af92e",
+      "file_path": "products/metrics/backend/metric_query_runner.py",
+      "old_name": "value",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 3063
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "c68af92e",
+      "file_path": "products/metrics/backend/tests/test_metric_query_runner.py",
+      "old_name": "interval",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 80
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "c68af92e",
+      "file_path": "products/metrics/backend/tests/test_metric_query_runner.py",
+      "old_name": "clauses",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 4
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "cc359cea",
+      "file_path": "products/metrics/backend/tests/test_metric_query_runner.py",
+      "old_name": "clauses",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 4
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "e9fdbd64",
+      "file_path": "products/metrics/backend/facade/api.py",
+      "old_name": "time",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 299
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "e9fdbd64",
+      "file_path": "products/metrics/backend/facade/api.py",
+      "old_name": "value",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 3063
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "e9fdbd64",
+      "file_path": "products/metrics/backend/presentation/api.py",
+      "old_name": "result_count",
+      "new_name": "series_count",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "e9fdbd64",
+      "file_path": "products/metrics/backend/presentation/api.py",
+      "old_name": "results",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 149
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "anthropic",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 115
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "prompt_token",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "completion_token",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "cache_read_token",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "cache_write_token",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "web_search",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 2
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "prompt_token",
+      "new_name": "completion_token",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "completion_token",
+      "new_name": "prompt_token",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "cache_read_token",
+      "new_name": "completion_token",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "posthog",
+      "commit": "5033159e",
+      "file_path": "nodejs/src/ingestion/ai/costs/providers/llm-costs.json",
+      "old_name": "ambient",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c38a4994",
+      "file_path": "composer.lock",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c38a4994",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c38a4994",
+      "file_path": "composer.lock",
+      "old_name": "url",
+      "new_name": "reference",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 121
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c38a4994",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": "url",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c38a4994",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c38a4994",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": "source",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c6314d52",
+      "file_path": "composer.lock",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c6314d52",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c6314d52",
+      "file_path": "composer.lock",
+      "old_name": "url",
+      "new_name": "reference",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 121
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c6314d52",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": "url",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c6314d52",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "c6314d52",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": "source",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "81a20a51",
+      "file_path": "composer.lock",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "81a20a51",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "81a20a51",
+      "file_path": "composer.lock",
+      "old_name": "url",
+      "new_name": "reference",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 121
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "81a20a51",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": "url",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "81a20a51",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "81a20a51",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": "source",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "url",
+      "new_name": "reference",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 121
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": "url",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": "source",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "description",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": "description",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b7bc85a2",
+      "file_path": "src/Appwrite/Platform/Modules/Functions/Http/Deployments/Create.php",
+      "old_name": "cli",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "url",
+      "new_name": "reference",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 121
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": "url",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": "source",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "suggest",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "description",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": "description",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "src/Appwrite/Platform/Modules/Functions/Http/Deployments/Create.php",
+      "old_name": "cli",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "0197f457",
+      "file_path": "src/Appwrite/Platform/Modules/Sites/Http/Deployments/Create.php",
+      "old_name": "cli",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b242caa3",
+      "file_path": "composer.lock",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b242caa3",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b242caa3",
+      "file_path": "composer.lock",
+      "old_name": "url",
+      "new_name": "reference",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 121
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b242caa3",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": "url",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b242caa3",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "b242caa3",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": "source",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "url",
+      "new_name": "reference",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 121
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": "url",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": "source",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "description",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": "description",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "9c90f404",
+      "file_path": "src/Appwrite/Platform/Modules/Functions/Http/Deployments/Create.php",
+      "old_name": "cli",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "url",
+      "new_name": "reference",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 121
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "reference",
+      "new_name": "url",
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "time",
+      "new_name": "source",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "suggest",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "description",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "appwrite",
+      "commit": "8791964e",
+      "file_path": "composer.lock",
+      "old_name": "source",
+      "new_name": "description",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 13
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "e05d3414",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "hits",
+      "new_name": "id",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 300
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "e05d3414",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "estimatedTotalHits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 14
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "e05d3414",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "e05d3414",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "name",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 82
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "e05d3414",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "id",
+      "new_name": "name",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/common/mod.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/common/mod.rs",
+      "old_name": "facette",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "network",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 44
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "self",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 11
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "leader",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 11
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "remotes",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 42
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "ms0",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "url",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 80
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "ms1",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "shards",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 22
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "searchApiKey",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 7
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "writeApiKey",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 7
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "status",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 75
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 21
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "filterableAttributes",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "filter",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 136
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "useNetwork",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "hits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 300
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "facette",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "_federation",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 2
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "indexUid",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 62
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "queriesPosition",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 1
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "weightedRankingScore",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 1
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "remote",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 23
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "query",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 80
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "processingTimeMs",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 28
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "limit",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 93
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "offset",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 79
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "estimatedTotalHits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 14
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "requestUid",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ab7ef9d0",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "remoteErrors",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "62fcaa5f",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "hits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 300
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "62fcaa5f",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "id",
+      "new_name": "hits",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "62fcaa5f",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "estimatedTotalHits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 14
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "62fcaa5f",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "62fcaa5f",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "name",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 82
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/common/mod.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/common/mod.rs",
+      "old_name": "facette",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "hits",
+      "new_name": "id",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 300
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "estimatedTotalHits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 14
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "network",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 44
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "self",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 11
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "leader",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 11
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "remotes",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 42
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "ms0",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "url",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 80
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "ms1",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "shards",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 22
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "searchApiKey",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 7
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "writeApiKey",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 7
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "status",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 75
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 21
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "filterableAttributes",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 12
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "filter",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 136
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "useNetwork",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "hits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 300
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "facette",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "_federation",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 2
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "indexUid",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 62
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "queriesPosition",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 1
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "weightedRankingScore",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 1
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "remote",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 23
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "query",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 80
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "processingTimeMs",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 28
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "limit",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 93
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "offset",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 79
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "estimatedTotalHits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 14
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "requestUid",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/search/multi/proxy.rs",
+      "old_name": "remoteErrors",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "name",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 82
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "4df82c4d",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "id",
+      "new_name": "name",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ea55a32c",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "hits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 300
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ea55a32c",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "id",
+      "new_name": "hits",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ea55a32c",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "estimatedTotalHits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 14
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ea55a32c",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "ea55a32c",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "name",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 82
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "af57de80",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "af57de80",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "name",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 82
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "af57de80",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "regenerate",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "af57de80",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "id",
+      "new_name": "name",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 296
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "301c4fee",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "hits",
+      "new_name": "id",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 300
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "301c4fee",
+      "file_path": "crates/meilisearch/tests/search/locales.rs",
+      "old_name": "estimatedTotalHits",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 14
+    },
+    {
+      "repo_label": "meilisearch",
+      "commit": "16e7291b",
+      "file_path": "crates/meilisearch/tests/vector/settings.rs",
+      "old_name": "regenerate",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "parse",
+      "commit": "ccf85f95",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "ccf85f95",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "576f4f67",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "576f4f67",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "0644675f",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "0644675f",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "ca55aafe",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "ca55aafe",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "c700ebd2",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "c700ebd2",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "07478de5",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "07478de5",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "a4118f68",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "a4118f68",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "2b9d93d2",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "2b9d93d2",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "1e0d6cee",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "1e0d6cee",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "828d0e0e",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "828d0e0e",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "216cf833",
+      "file_path": "package-lock.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "parse",
+      "commit": "216cf833",
+      "file_path": "package.json",
+      "old_name": "version",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 24
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "28182089",
+      "file_path": "apis/record_auth_with_oauth2_test.go",
+      "old_name": "redirectURL",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 33
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "28182089",
+      "file_path": "apis/record_auth_with_oauth2_test.go",
+      "old_name": "codeVerifier",
+      "new_name": "redirectURL",
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 36
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "aa7be1ed",
+      "file_path": "ui/dist/assets/index-O9odt_Ys.js",
+      "old_name": "a",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 372
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "aa7be1ed",
+      "file_path": "ui/dist/assets/index-O9odt_Ys.js",
+      "old_name": "b",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 28
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "aa7be1ed",
+      "file_path": "ui/dist/assets/index-O9odt_Ys.js",
+      "old_name": "data",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 220
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "72df31e2",
+      "file_path": "ui/dist/assets/index-n-P6rbrv.js",
+      "old_name": "a",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 372
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "72df31e2",
+      "file_path": "ui/dist/assets/index-n-P6rbrv.js",
+      "old_name": "b",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 28
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "72df31e2",
+      "file_path": "ui/dist/assets/index-n-P6rbrv.js",
+      "old_name": "data",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 220
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "72df31e2",
+      "file_path": "ui/src/fields/file/settings.js",
+      "old_name": "array",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 5
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "72df31e2",
+      "file_path": "ui/src/fields/relation/settings.js",
+      "old_name": "array",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 5
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "72df31e2",
+      "file_path": "ui/src/fields/select/settings.js",
+      "old_name": "array",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 5
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "77639f94",
+      "file_path": "ui/dist/assets/index-DgPYXC7i.js",
+      "old_name": "a",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 372
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "77639f94",
+      "file_path": "ui/dist/assets/index-DgPYXC7i.js",
+      "old_name": "b",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 28
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "77639f94",
+      "file_path": "ui/dist/assets/index-DgPYXC7i.js",
+      "old_name": "data",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 220
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "77639f94",
+      "file_path": "ui/src/fields/geoPoint/input.js",
+      "old_name": "required",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 20
+    },
+    {
+      "repo_label": "pocketbase",
+      "commit": "77639f94",
+      "file_path": "ui/src/fields/select/settings.js",
+      "old_name": "array",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 5
+    },
+    {
+      "repo_label": "supabase-postgrest",
+      "commit": "913fe001",
+      "file_path": "test/io/test_io.py",
+      "old_name": "PGRST_INTERNAL_SCHEMA_CACHE_LOAD_SLEEP",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "supabase-postgrest",
+      "commit": "913fe001",
+      "file_path": "test/io/test_io.py",
+      "old_name": "PGRST_DB_POOL",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "supabase-postgrest",
+      "commit": "913fe001",
+      "file_path": "test/io/test_io.py",
+      "old_name": "PGRST_INTERNAL_SCHEMA_CACHE_RELATIONSHIP_LOAD_SLEEP",
+      "new_name": null,
+      "frontend_uses_old": false,
+      "detector_found_consumer": false,
+      "consumer_count": 0
+    },
+    {
+      "repo_label": "supabase-postgrest",
+      "commit": "c7260bdd",
+      "file_path": "test/spec/Feature/Query/QuerySpec.hs",
+      "old_name": "user_id",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 84
+    },
+    {
+      "repo_label": "supabase-postgrest",
+      "commit": "c7260bdd",
+      "file_path": "test/spec/Feature/Query/QuerySpec.hs",
+      "old_name": "files",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 58
+    },
+    {
+      "repo_label": "supabase-postgrest",
+      "commit": "c7260bdd",
+      "file_path": "test/spec/Feature/Query/QuerySpec.hs",
+      "old_name": "filename",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 11
+    },
+    {
+      "repo_label": "supabase-postgrest",
+      "commit": "c7260bdd",
+      "file_path": "test/spec/Feature/Query/QuerySpec.hs",
+      "old_name": "content",
+      "new_name": null,
+      "frontend_uses_old": true,
+      "detector_found_consumer": true,
+      "consumer_count": 143
+    }
+  ],
+  "errors": [
+    {
+      "label": "medusa",
+      "error": "Cloning into 'eval/work/frontend/medusa'...\nremote: Repository not found.\nfatal: repository 'https://github.com/medusajs/medusa-js.git/' not found\n"
+    },
+    {
+      "label": "tailscale",
+      "error": "Cloning into 'eval/work/frontend/tailscale'...\nremote: Repository not found.\nfatal: repository 'https://github.com/tailscale/tailscale-client-js.git/' not found\n"
+    },
+    {
+      "label": "gotify",
+      "error": "Cloning into 'eval/work/frontend/gotify'...\nremote: Repository not found.\nfatal: repository 'https://github.com/gotify/gotify-ui.git/' not found\n"
+    },
+    {
+      "label": "directus",
+      "error": "Cloning into 'eval/work/frontend/directus'...\nremote: Repository not found.\nfatal: repository 'https://github.com/directus/sdk.git/' not found\n"
+    }
+  ]
+}

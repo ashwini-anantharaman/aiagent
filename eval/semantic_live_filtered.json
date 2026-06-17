@@ -1,0 +1,616 @@
+{
+  "started_at": "2026-06-16T04:12:16.024245+00:00",
+  "threshold": 0.75,
+  "baseline": "eval/semantic_live.json",
+  "candidates_run": 10,
+  "prefilter_skipped_llm": 8,
+  "llm_calls_made": 2,
+  "total_semantic_flags": 5,
+  "above_threshold": 2,
+  "below_threshold": 3,
+  "cases": [
+    {
+      "repo": "posthog",
+      "commit": "30813dc1",
+      "diff_chars": 2180,
+      "prefilter_removed_files": 2,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "surface_summary": [
+        {
+          "path": "posthog/hogql/database/database.py",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "posthog/hogql/database/test/test_database.py",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "matches exclude pattern (tests/infra/internal/build)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "ea1a4040",
+      "diff_chars": 8331,
+      "prefilter_removed_files": 6,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude, out_of_scope)",
+      "surface_summary": [
+        {
+          "path": "constants.tsx",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/cohorts/CohortCalculationHistory.tsx",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/cohorts/CohortEdit.tsx",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/cohorts/CohortSceneMenuBar.tsx",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/cohorts/cohortCalculationHistorySceneLogic.test.ts",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "matches exclude pattern (tests/infra/internal/build)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/cohorts/cohortCalculationHistorySceneLogic.ts",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "be8d5af7",
+      "diff_chars": 10423,
+      "prefilter_removed_files": 2,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude, out_of_scope)",
+      "surface_summary": [
+        {
+          "path": "constants.tsx",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/feature-flags/FeatureFlagSchedule.tsx",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "57f74c7e",
+      "diff_chars": 27138,
+      "prefilter_removed_files": 7,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "surface_summary": [
+        {
+          "path": "posthog/kafka_client/routing.py",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "posthog/kafka_client/topics.py",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "products/feature_flags/backend/flags_cache.py",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "products/feature_flags/backend/flags_cache_messages.py",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "products/feature_flags/backend/test/test_flags_cache.py",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "matches exclude pattern (tests/infra/internal/build)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "products/feature_flags/backend/test/test_flags_cache_messages.py",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "matches exclude pattern (tests/infra/internal/build)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "rust/feature-flags/tests/fixtures/flags_cache_invalidation_v1.json",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "matches exclude pattern (tests/infra/internal/build)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "13c0f73b",
+      "diff_chars": 35931,
+      "prefilter_removed_files": 5,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude, out_of_scope)",
+      "surface_summary": [
+        {
+          "path": "frontend/src/scenes/feature-flags/FeatureFlagReleaseConditions.tsx",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/feature-flags/FeatureFlagReleaseConditionsCollapsible.tsx",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/feature-flags/FeatureFlagReleaseConditionsReadonly.tsx",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/feature-flags/featureFlagReleaseConditionsLogic.test.ts",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "matches exclude pattern (tests/infra/internal/build)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "frontend/src/scenes/feature-flags/featureFlagReleaseConditionsLogic.ts",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "c38a4994",
+      "diff_chars": 21600,
+      "prefilter_removed_files": 6,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "surface_summary": [
+        {
+          "path": "app/realtime.php",
+          "verdict": "include",
+          "role": "producer",
+          "reasons": [
+            "matches producer contract-surface pattern"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "composer.json",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "matches exclude pattern (tests/infra/internal/build)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "composer.lock",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "src/Appwrite/Platform/Modules/Functions/Http/Functions/Update.php",
+          "verdict": "include",
+          "role": "producer",
+          "reasons": [
+            "matches producer contract-surface pattern"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "src/Appwrite/Platform/Modules/Sites/Http/Sites/Update.php",
+          "verdict": "include",
+          "role": "producer",
+          "reasons": [
+            "matches producer contract-surface pattern"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "tests/e2e/Services/Functions/FunctionsCustomServerTest.php",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "comment or docstring only change"
+          ],
+          "comment_only": true,
+          "error_handling_only": false
+        },
+        {
+          "path": "tests/e2e/Services/Sites/SitesBase.php",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "tests/e2e/Services/Storage/StorageBase.php",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "tests/e2e/Services/VCS/VCSConsoleClientTest.php",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [
+        {
+          "description": "The 'user' field in the connected payload has changed from potentially being a user object to a sanitized user object, which may affect how the frontend interprets user data.",
+          "change_type": "other",
+          "affected_fields": [
+            "user"
+          ],
+          "confidence": 0.8,
+          "evidence": "Changed from 'user' => $user to 'user' => $sanitizedUser",
+          "auto_act": true
+        },
+        {
+          "description": "The 'teamId' parameter in the updateStats function has changed from being required to nullable, which may affect how the frontend handles team-related data.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "teamId"
+          ],
+          "confidence": 0.7,
+          "evidence": "Changed from 'updateStats' function signature to remove payloadJson parameter",
+          "auto_act": false
+        },
+        {
+          "description": "The logic for decrementing 'connectionsTotal' now checks if 'projectId' is not empty before decrementing, which may lead to different behavior in tracking connections.",
+          "change_type": "other",
+          "affected_fields": [
+            "connectionsTotal"
+          ],
+          "confidence": 0.6,
+          "evidence": "Added check for !empty($projectId) before decrementing connectionsTotal",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 2
+    },
+    {
+      "repo": "appwrite",
+      "commit": "c6314d52",
+      "diff_chars": 2122,
+      "prefilter_removed_files": 3,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude, out_of_scope)",
+      "surface_summary": [
+        {
+          "path": "workflows/ci.yml",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "app/views/install/compose.phtml",
+          "verdict": "out_of_scope",
+          "role": "consumer",
+          "reasons": [
+            "consumer-side path in monorepo (not a drift source)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "docker-compose.yml",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "81a20a51",
+      "diff_chars": 2608,
+      "prefilter_removed_files": 2,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "surface_summary": [
+        {
+          "path": "composer.lock",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "tests/e2e/Services/Sites/SitesBase.php",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "6e581014",
+      "diff_chars": 3448,
+      "prefilter_removed_files": 3,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "surface_summary": [
+        {
+          "path": "src/Appwrite/Platform/Modules/Functions/Http/Functions/Update.php",
+          "verdict": "exclude",
+          "role": "producer",
+          "reasons": [
+            "comment or docstring only change"
+          ],
+          "comment_only": true,
+          "error_handling_only": false
+        },
+        {
+          "path": "src/Appwrite/Platform/Modules/Sites/Http/Sites/Update.php",
+          "verdict": "exclude",
+          "role": "producer",
+          "reasons": [
+            "comment or docstring only change"
+          ],
+          "comment_only": true,
+          "error_handling_only": false
+        },
+        {
+          "path": "tests/e2e/Services/Functions/FunctionsCustomServerTest.php",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "comment or docstring only change"
+          ],
+          "comment_only": true,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "a553db94",
+      "diff_chars": 6146,
+      "prefilter_removed_files": 1,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "surface_summary": [
+        {
+          "path": "src/Appwrite/Platform/Modules/Functions/Http/Functions/Update.php",
+          "verdict": "include",
+          "role": "producer",
+          "reasons": [
+            "matches producer contract-surface pattern"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "src/Appwrite/Platform/Modules/Sites/Http/Sites/Update.php",
+          "verdict": "include",
+          "role": "producer",
+          "reasons": [
+            "matches producer contract-surface pattern"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        },
+        {
+          "path": "tests/e2e/Services/Functions/FunctionsCustomServerTest.php",
+          "verdict": "exclude",
+          "role": "unknown",
+          "reasons": [
+            "not on contract surface (internal utility / non-API code)"
+          ],
+          "comment_only": false,
+          "error_handling_only": false
+        }
+      ],
+      "semantic_flags": [
+        {
+          "description": "The logic for handling the 'providerRepositoryId' has changed to preserve existing values when it is omitted (null). This introduces a semantic change in how the API handles updates, particularly in the context of existing connections.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "providerRepositoryId"
+          ],
+          "confidence": 0.8,
+          "evidence": "The new logic checks if 'providerRepositoryId' is null and preserves existing values if the function or site is already connected.",
+          "auto_act": true
+        },
+        {
+          "description": "The handling of 'providerBranch' and 'providerRootDirectory' has been modified to use existing values if they are not provided in the update. This could lead to different behaviors in updates depending on whether these fields are explicitly set or omitted.",
+          "change_type": "default",
+          "affected_fields": [
+            "providerBranch",
+            "providerRootDirectory"
+          ],
+          "confidence": 0.7,
+          "evidence": "The use of the conditional operator (?:) to assign existing values if the new values are not provided indicates a change in default behavior.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 1
+    }
+  ]
+}

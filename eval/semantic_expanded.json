@@ -1,0 +1,1000 @@
+{
+  "started_at": "2026-06-16T04:23:44.213945+00:00",
+  "threshold": 0.75,
+  "candidates_run": 35,
+  "prefilter_skipped_llm": 17,
+  "llm_calls_made": 18,
+  "total_semantic_flags": 56,
+  "above_threshold": 28,
+  "below_threshold": 28,
+  "repos": [
+    "posthog",
+    "appwrite"
+  ],
+  "cases": [
+    {
+      "repo": "posthog",
+      "commit": "30813dc1",
+      "diff_chars": 2180,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "ea1a4040",
+      "diff_chars": 8331,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude, out_of_scope)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "be8d5af7",
+      "diff_chars": 10423,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude, out_of_scope)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "57f74c7e",
+      "diff_chars": 27138,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "13c0f73b",
+      "diff_chars": 35931,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude, out_of_scope)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "fd026c11",
+      "diff_chars": 283494,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The removal of the grace period for SDK releases may change the semantics of how health issues are determined, particularly for the 'sdk_outdated' kind. This could affect the logic used on the frontend to display health issues related to SDKs.",
+          "change_type": "other",
+          "affected_fields": [
+            "sdk_outdated"
+          ],
+          "confidence": 0.8,
+          "evidence": "The diff shows that the exclusion of SDKs within the freshness grace period has been removed, which alters the criteria for determining health issues.",
+          "auto_act": true
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "ae7a1bac",
+      "diff_chars": 20805,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The addition of 'rate' and 'increase' to the AggregationEnum indicates a change in the available aggregation types, which may affect how clients interpret the data.",
+          "change_type": "enum",
+          "affected_fields": [
+            "aggregation"
+          ],
+          "confidence": 0.8,
+          "evidence": "New enum values 'Rate' and 'Increase' added to AggregationEnum.",
+          "auto_act": true
+        },
+        {
+          "description": "'rate' is specified as 'per-second', which implies a change in the expected unit of measurement for this aggregation type. This could lead to confusion if the frontend does not account for this unit.",
+          "change_type": "units",
+          "affected_fields": [
+            "aggregation"
+          ],
+          "confidence": 0.7,
+          "evidence": "'rate' (per-second) added to the documentation for aggregation.",
+          "auto_act": false
+        },
+        {
+          "description": "The documentation for the aggregation field has been updated to include specific handling for counter resets and delta temporality, which may change how the frontend interprets the data.",
+          "change_type": "other",
+          "affected_fields": [
+            "aggregation"
+          ],
+          "confidence": 0.6,
+          "evidence": "Updated documentation mentions Prometheus counter-reset handling and delta-temporality.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 2
+    },
+    {
+      "repo": "posthog",
+      "commit": "1506106e",
+      "diff_chars": 13245,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "c68af92e",
+      "diff_chars": 31797,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The `interval` field has changed from `IntervalEnum` to `BatchExportIntervalEnum`, which may imply a change in the set of allowed values or their meanings.",
+          "change_type": "enum",
+          "affected_fields": [
+            "interval"
+          ],
+          "confidence": 0.8,
+          "evidence": "The previous `IntervalEnum` was replaced with `BatchExportIntervalEnum`, which may have different values or semantics.",
+          "auto_act": true
+        },
+        {
+          "description": "The `scope` field in `_MetricFilter` has changed from `_MetricFilterScopeEnum` to `MetricAttributeScopeEnum`, which may indicate a change in the allowed values for this field.",
+          "change_type": "enum",
+          "affected_fields": [
+            "scope"
+          ],
+          "confidence": 0.8,
+          "evidence": "The type of `scope` was changed from `_MetricFilterScopeEnum` to `MetricAttributeScopeEnum`, potentially altering the valid options.",
+          "auto_act": true
+        },
+        {
+          "description": "The `groupBy` field has been introduced, which allows for splitting series by a specified key and scope, changing the semantics of how data can be queried.",
+          "change_type": "other",
+          "affected_fields": [
+            "groupBy"
+          ],
+          "confidence": 0.7,
+          "evidence": "The addition of the `groupBy` field introduces new functionality that was not present before.",
+          "auto_act": false
+        },
+        {
+          "description": "The `interval` field in the `_MetricName` interface is now nullable, which changes how clients can handle this field.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "interval"
+          ],
+          "confidence": 0.9,
+          "evidence": "The `interval` field is now defined as `MetricQueryIntervalEnum | null`, indicating it can be omitted.",
+          "auto_act": true
+        }
+      ],
+      "above_threshold": 3,
+      "below_threshold": 1
+    },
+    {
+      "repo": "posthog",
+      "commit": "cc359cea",
+      "diff_chars": 23455,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The 'scope' field in the _MetricFilter interface is now optional (nullable), which may lead to cases where it is not provided, defaulting to 'auto'. This changes the expected behavior of the API when no scope is specified.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "scope"
+          ],
+          "confidence": 0.8,
+          "evidence": "The scope field is marked as optional (scope?: _MetricFilterScopeEnum) in the new interface.",
+          "auto_act": true
+        },
+        {
+          "description": "The default value for the 'scope' field is now 'auto', which may change the filtering behavior if not explicitly set by the user. This could lead to different results in queries that previously required a specific scope.",
+          "change_type": "default",
+          "affected_fields": [
+            "scope"
+          ],
+          "confidence": 0.7,
+          "evidence": "The commit message states that 'scope' defaults to 'auto'.",
+          "auto_act": false
+        },
+        {
+          "description": "The addition of the OpEnum introduces new comparison operators for filtering metrics, which may change how queries are constructed and interpreted. The semantics of the operators may differ from previous implementations.",
+          "change_type": "enum",
+          "affected_fields": [
+            "op"
+          ],
+          "confidence": 0.6,
+          "evidence": "New operators 'eq', 'neq', 'regex', and 'not_regex' are introduced in the OpEnum.",
+          "auto_act": false
+        },
+        {
+          "description": "The filters are now explicitly ANDed together in the query, which may change the expected behavior of how multiple filters interact compared to previous implementations.",
+          "change_type": "other",
+          "affected_fields": [
+            "filters"
+          ],
+          "confidence": 0.5,
+          "evidence": "The commit message mentions that filters are ANDed into the WHERE clause.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 3
+    },
+    {
+      "repo": "posthog",
+      "commit": "af8dc815",
+      "diff_chars": 91537,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "e9fdbd64",
+      "diff_chars": 22090,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The `metric_name` field is now nullable, which may change how the frontend handles this field when it is absent.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "metric_name"
+          ],
+          "confidence": 0.8,
+          "evidence": "The comment indicates that `metric_name` can be null for formula results.",
+          "auto_act": true
+        },
+        {
+          "description": "The `clause` field is also now nullable, which could affect the frontend's logic if it expects a non-null value.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "clause"
+          ],
+          "confidence": 0.8,
+          "evidence": "The comment specifies that `clause` can be null.",
+          "auto_act": true
+        },
+        {
+          "description": "The response structure has changed from a flat list to a nested structure, which may affect how the frontend processes the data.",
+          "change_type": "other",
+          "affected_fields": [
+            "results"
+          ],
+          "confidence": 0.9,
+          "evidence": "The new structure is `{results: [{labels, points, metric_name, clause}]}` instead of a flat list.",
+          "auto_act": true
+        },
+        {
+          "description": "The `points` field has changed from being part of a flat structure to being nested within `_MetricSeries`, which may require changes in how the frontend accesses this data.",
+          "change_type": "other",
+          "affected_fields": [
+            "points"
+          ],
+          "confidence": 0.9,
+          "evidence": "The `points` field is now part of the `_MetricSeries` interface.",
+          "auto_act": true
+        }
+      ],
+      "above_threshold": 4,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "c5724c31",
+      "diff_chars": 198123,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "9c7cf03c",
+      "diff_chars": 1029325,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The `agent-applications-destroy` endpoint now performs a soft-delete by setting `archived=true` and stamping `archived_at`, which changes the semantics of deletion from a hard delete to a soft delete.",
+          "change_type": "other",
+          "affected_fields": [
+            "archived",
+            "archived_at"
+          ],
+          "confidence": 0.9,
+          "evidence": "Soft-delete: `archived=true`, `archived_at` stamped. Existing revisions stay queryable for audit; further CRUD on this app is blocked until you create a new app with the same slug (the unique constraint is scoped to `archived=false`).",
+          "auto_act": true
+        },
+        {
+          "description": "The `agent-applications-revisions-create` endpoint's body shape is specified to mirror the AgentRevision serializer, indicating a change in the expected structure of the request payload.",
+          "change_type": "other",
+          "affected_fields": [
+            "spec",
+            "parent_revision"
+          ],
+          "confidence": 0.8,
+          "evidence": "Body shape mirrors the AgentRevision serializer \u2014 the only fields you typically set are `spec` (initial JSON) and `parent_revision` (optional, lets the diff UI show what you're changing).",
+          "auto_act": true
+        },
+        {
+          "description": "The `agent-applications-list` endpoint now explicitly states that it returns `id`, `slug`, `name`, `description`, `live_revision`, and `archived state`, which clarifies the expected response structure.",
+          "change_type": "other",
+          "affected_fields": [
+            "id",
+            "slug",
+            "name",
+            "description",
+            "live_revision",
+            "archived"
+          ],
+          "confidence": 0.85,
+          "evidence": "Returns id, slug, name, description, live_revision, archived state.",
+          "auto_act": true
+        },
+        {
+          "description": "The `agent-applications-revisions-bundle-update` endpoint now specifies that it performs a full replace of the bundle, which changes the expected behavior from incremental updates to a complete overwrite.",
+          "change_type": "other",
+          "affected_fields": [
+            "agent_md",
+            "skills",
+            "tools",
+            "spec"
+          ],
+          "confidence": 0.9,
+          "evidence": "Body shape matches the GET response: `{ agent_md, skills, tools, spec }`. **Full replace** \u2014 anything not in the payload is deleted.",
+          "auto_act": true
+        }
+      ],
+      "above_threshold": 4,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "5033159e",
+      "diff_chars": 9150,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "9704615e",
+      "diff_chars": 2963,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "c9eea079",
+      "diff_chars": 3218,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "b1a82b4d",
+      "diff_chars": 269871,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "A new enum 'DataWarehouseSourceCategory' has been introduced, which categorizes sources into specific groups. This changes the way sources are classified and may affect how the frontend interprets source categories.",
+          "change_type": "enum",
+          "affected_fields": [
+            "category"
+          ],
+          "confidence": 0.9,
+          "evidence": "The addition of the 'DataWarehouseSourceCategory' enum with specific values alters the categorization of sources.",
+          "auto_act": true
+        },
+        {
+          "description": "The 'category' field is now optional at the type level but must be set for every registered source, which may lead to inconsistencies if not handled properly.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "category"
+          ],
+          "confidence": 0.8,
+          "evidence": "The description states that 'category' is optional at the type level but must be set for registered sources, indicating a change in enforcement.",
+          "auto_act": true
+        },
+        {
+          "description": "The 'keywords' field has been added to the SourceConfig interface, which allows for extra search terms. This changes the data structure and may affect how sources are searched and displayed.",
+          "change_type": "other",
+          "affected_fields": [
+            "keywords"
+          ],
+          "confidence": 0.7,
+          "evidence": "The addition of the 'keywords' field introduces new functionality for search terms.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 2,
+      "below_threshold": 1
+    },
+    {
+      "repo": "posthog",
+      "commit": "0a59d232",
+      "diff_chars": 11747,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "posthog",
+      "commit": "e004d651",
+      "diff_chars": 8471,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "5f23b0e8",
+      "diff_chars": 3164,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The change in the order of operations now ensures that the data-plane database is resolved before writing metadata, which prevents orphaned collections. This alters the expected behavior of the API when interacting with provisioning databases.",
+          "change_type": "other",
+          "affected_fields": [
+            "collection metadata",
+            "data-plane database"
+          ],
+          "confidence": 0.8,
+          "evidence": "The commit message indicates that previously, writing the metadata row first could lead to orphaned collections, which would not be valid for document operations.",
+          "auto_act": true
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "c38a4994",
+      "diff_chars": 21600,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The 'user' field in the connected payload has changed from potentially being a user object to a sanitized user object, which may have different properties or structure.",
+          "change_type": "other",
+          "affected_fields": [
+            "user"
+          ],
+          "confidence": 0.8,
+          "evidence": "Changed from 'user' => $user to 'user' => $sanitizedUser",
+          "auto_act": true
+        },
+        {
+          "description": "The 'providerRepositoryId' is now conditionally set to an empty string if it was previously null, which may affect how the frontend interprets the presence of this field.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "providerRepositoryId"
+          ],
+          "confidence": 0.7,
+          "evidence": "Omitted providerRepositoryId (null) on a connected function \u2014 preserve existing VCS values",
+          "auto_act": false
+        },
+        {
+          "description": "The 'teamId' parameter in the updateStats function has been removed, which may affect how statistics are tracked and reported.",
+          "change_type": "other",
+          "affected_fields": [
+            "teamId"
+          ],
+          "confidence": 0.6,
+          "evidence": "Changed from 'updateStats' function signature to remove 'string $payloadJson'",
+          "auto_act": false
+        },
+        {
+          "description": "The handling of the 'projectId' in the onClose function has changed to check for emptiness before decrementing stats, which may lead to different behavior in tracking connections.",
+          "change_type": "other",
+          "affected_fields": [
+            "projectId"
+          ],
+          "confidence": 0.5,
+          "evidence": "Added check for !empty($projectId) before decrementing connectionsTotal",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 3
+    },
+    {
+      "repo": "appwrite",
+      "commit": "c6314d52",
+      "diff_chars": 29251,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The 'user' field in the connected payload has changed from a sanitized user object to potentially null, which may affect how the frontend handles user data.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "user"
+          ],
+          "confidence": 0.8,
+          "evidence": "The line changed from 'user' => $sanitizedUser to 'user' => $user, where $sanitizedUser could be null.",
+          "auto_act": true
+        },
+        {
+          "description": "The updateStats function now requires an additional parameter 'payloadJson', which changes the expected number of parameters and their meaning in the context of telemetry.",
+          "change_type": "other",
+          "affected_fields": [
+            "updateStats"
+          ],
+          "confidence": 0.7,
+          "evidence": "The function signature changed from 'static function (string $projectId, ?string $teamId)' to 'static function (string $projectId, ?string $teamId, string $payloadJson)'.",
+          "auto_act": false
+        },
+        {
+          "description": "The logic for handling the 'authorization' field has been modified, which may affect how authorization is processed for connections.",
+          "change_type": "other",
+          "affected_fields": [
+            "authorization"
+          ],
+          "confidence": 0.6,
+          "evidence": "The condition for setting 'authorization' has changed, potentially altering when and how it is applied.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 2
+    },
+    {
+      "repo": "appwrite",
+      "commit": "81a20a51",
+      "diff_chars": 2608,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "18f4c32f",
+      "diff_chars": 6850,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The handling of the 'providerRepositoryId' field has changed to allow for null values, which may affect how the frontend interprets the absence of this value.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "providerRepositoryId"
+          ],
+          "confidence": 0.8,
+          "evidence": "The code now explicitly checks if 'providerRepositoryId' is null and preserves existing values if it is omitted.",
+          "auto_act": true
+        },
+        {
+          "description": "The logic for preserving existing VCS values when 'providerRepositoryId' is null may lead to different behavior in the frontend, especially in how updates are processed.",
+          "change_type": "other",
+          "affected_fields": [
+            "providerRepositoryId",
+            "installationId",
+            "providerBranch",
+            "providerRootDirectory",
+            "repositoryId",
+            "repositoryInternalId"
+          ],
+          "confidence": 0.7,
+          "evidence": "The new logic introduces a condition that alters the state of several fields based on the nullability of 'providerRepositoryId'.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 1
+    },
+    {
+      "repo": "appwrite",
+      "commit": "e2b2b66a",
+      "diff_chars": 14716,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The `projectId` is now conditionally checked for emptiness before being used, which may imply that it can be null or empty in certain contexts, affecting how the frontend handles this field.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "projectId"
+          ],
+          "confidence": 0.8,
+          "evidence": "if (!empty($projectId)) { triggerStats([...], $projectId); }",
+          "auto_act": true
+        },
+        {
+          "description": "The `user` field in the connected payload has been changed to `sanitizedUser`, which may have different properties or structure, affecting how the frontend processes user data.",
+          "change_type": "other",
+          "affected_fields": [
+            "user"
+          ],
+          "confidence": 0.7,
+          "evidence": "'user' => $sanitizedUser",
+          "auto_act": false
+        },
+        {
+          "description": "The `updateStats` function no longer takes `payloadJson` as a parameter, which may change the expected behavior or data sent to the telemetry system.",
+          "change_type": "other",
+          "affected_fields": [
+            "updateStats"
+          ],
+          "confidence": 0.6,
+          "evidence": "The function signature changed from 'function (string $projectId, ?string $teamId, string $payloadJson)' to 'function (string $projectId, ?string $teamId)'",
+          "auto_act": false
+        },
+        {
+          "description": "The handling of `authorization` has been modified to include a check for the existence of connections, which may change the logic for how authorization is applied.",
+          "change_type": "other",
+          "affected_fields": [
+            "authorization"
+          ],
+          "confidence": 0.7,
+          "evidence": "if (!isset($realtime->connections[$connection])) { ... }",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 3
+    },
+    {
+      "repo": "appwrite",
+      "commit": "7bff6e98",
+      "diff_chars": 4051,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The addition of fetching the installation document may imply that the installation data is now required for further processing, which could affect how the frontend handles installation-related data.",
+          "change_type": "other",
+          "affected_fields": [
+            "installation"
+          ],
+          "confidence": 0.7,
+          "evidence": "The line 'installation = $dbForPlatform->getDocument('installations', $installationId);' indicates that the installation document is now being fetched, which may change the expectations for the frontend regarding the availability and necessity of installation data.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 0,
+      "below_threshold": 1
+    },
+    {
+      "repo": "appwrite",
+      "commit": "6e581014",
+      "diff_chars": 3448,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "a553db94",
+      "diff_chars": 14012,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The handling of 'providerRepositoryId' has changed to allow for null values, which may affect the expected behavior when this field is omitted.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "providerRepositoryId"
+          ],
+          "confidence": 0.8,
+          "evidence": "If providerRepositoryId is omitted (null) and function is already connected, preserve existing VCS values.",
+          "auto_act": true
+        },
+        {
+          "description": "The logic for preserving existing VCS values when 'providerRepositoryId' is null may lead to unexpected behavior if the field is not handled correctly on the frontend.",
+          "change_type": "other",
+          "affected_fields": [
+            "providerRepositoryId",
+            "installationId",
+            "providerBranch",
+            "providerRootDirectory",
+            "repositoryId",
+            "repositoryInternalId"
+          ],
+          "confidence": 0.7,
+          "evidence": "The code now preserves existing values for multiple fields if 'providerRepositoryId' is null.",
+          "auto_act": false
+        },
+        {
+          "description": "The logic for determining if a function or site is connected has changed, which may affect how the frontend interprets the connection state.",
+          "change_type": "other",
+          "affected_fields": [
+            "isConnected"
+          ],
+          "confidence": 0.6,
+          "evidence": "The isConnected variable is now determined by checking if providerRepositoryId is not empty.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 2
+    },
+    {
+      "repo": "appwrite",
+      "commit": "b7bc85a2",
+      "diff_chars": 51640,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The field 'sourceChunksUploaded' is now being updated with a maximum value that includes the count of chunks from metadata, which may change the expected behavior of how uploaded chunks are calculated.",
+          "change_type": "other",
+          "affected_fields": [
+            "sourceChunksUploaded"
+          ],
+          "confidence": 0.8,
+          "evidence": "chunksUploaded = max($uploaded, $chunksUploaded, (int) ($metadata['chunks'] ?? 0));",
+          "auto_act": true
+        },
+        {
+          "description": "The 'sourceMetadata' field is now merged using a new function which may alter the structure of the metadata being stored, potentially affecting how clients interpret this data.",
+          "change_type": "other",
+          "affected_fields": [
+            "sourceMetadata"
+          ],
+          "confidence": 0.7,
+          "evidence": "$metadata = $mergeUploadMetadata($deployment->getAttribute('sourceMetadata', []), $metadata);",
+          "auto_act": false
+        },
+        {
+          "description": "The method for uploading chunks has changed from 'upload' to 'uploadChunk', which may imply a change in the expected parameters or behavior of the upload process.",
+          "change_type": "other",
+          "affected_fields": [
+            "upload"
+          ],
+          "confidence": 0.6,
+          "evidence": "$chunksUploaded = $deviceForFunctions->uploadChunk($fileTmpName, $path, $chunk, $chunks, $metadata);",
+          "auto_act": false
+        },
+        {
+          "description": "The logic for creating a new deployment document has been altered, which may affect how deployments are initialized and the expected state of the deployment object.",
+          "change_type": "other",
+          "affected_fields": [
+            "deployment"
+          ],
+          "confidence": 0.5,
+          "evidence": "The creation of the deployment document is now conditional on the content range being non-empty.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 3
+    },
+    {
+      "repo": "appwrite",
+      "commit": "0197f457",
+      "diff_chars": 59754,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The 'user' field in the connected payload has changed from potentially being a null value to being sanitized, which may affect how the frontend interprets the user data.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "user"
+          ],
+          "confidence": 0.8,
+          "evidence": "Changed from 'user' => $user to 'user' => $sanitizedUser",
+          "auto_act": true
+        },
+        {
+          "description": "The 'updateStats' function no longer takes 'payloadJson' as a parameter, which may change how statistics are calculated and reported.",
+          "change_type": "other",
+          "affected_fields": [
+            "updateStats"
+          ],
+          "confidence": 0.7,
+          "evidence": "Changed from 'updateStats = static function (string $projectId, ?string $teamId, string $payloadJson)' to 'updateStats = static function (string $projectId, ?string $teamId)'",
+          "auto_act": false
+        },
+        {
+          "description": "The handling of 'projectId' in the onClose function has changed to check for emptiness before decrementing stats, which may lead to different behavior when a projectId is not set.",
+          "change_type": "other",
+          "affected_fields": [
+            "projectId"
+          ],
+          "confidence": 0.6,
+          "evidence": "Changed from decrementing stats unconditionally to checking if 'projectId' is not empty.",
+          "auto_act": false
+        },
+        {
+          "description": "The 'type' variable is now determined after the try block instead of before, which may affect its availability in certain contexts.",
+          "change_type": "other",
+          "affected_fields": [
+            "type"
+          ],
+          "confidence": 0.5,
+          "evidence": "Moved the assignment of 'type' to after the try block.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 1,
+      "below_threshold": 3
+    },
+    {
+      "repo": "appwrite",
+      "commit": "b242caa3",
+      "diff_chars": 2330,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "9c90f404",
+      "diff_chars": 59450,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The field 'sourceChunksUploaded' is now being updated with a maximum value that includes the count of chunks from metadata, which may change the expected behavior of how uploaded chunks are calculated.",
+          "change_type": "other",
+          "affected_fields": [
+            "sourceChunksUploaded"
+          ],
+          "confidence": 0.8,
+          "evidence": "Updated calculation: $chunksUploaded = max($uploaded, $chunksUploaded, (int) ($metadata['chunks'] ?? 0));",
+          "auto_act": true
+        },
+        {
+          "description": "The 'sourceMetadata' field is now merged with a new function that includes parts and chunks, which may alter the structure and expected content of this field.",
+          "change_type": "other",
+          "affected_fields": [
+            "sourceMetadata"
+          ],
+          "confidence": 0.7,
+          "evidence": "The mergeUploadMetadata function modifies how sourceMetadata is constructed.",
+          "auto_act": false
+        },
+        {
+          "description": "The method for uploading chunks has changed from 'upload' to 'uploadChunk', which may imply a change in the expected parameters or behavior of the upload process.",
+          "change_type": "other",
+          "affected_fields": [
+            "upload"
+          ],
+          "confidence": 0.9,
+          "evidence": "Changed from $chunksUploaded = $deviceForFunctions->upload(...) to $chunksUploaded = $deviceForFunctions->uploadChunk(...)",
+          "auto_act": true
+        },
+        {
+          "description": "The handling of the 'completed' state has been altered, potentially affecting the response to the client regarding the status of the deployment.",
+          "change_type": "other",
+          "affected_fields": [
+            "completed"
+          ],
+          "confidence": 0.6,
+          "evidence": "The completed state is now set based on different conditions and may not be set at all in some cases.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 2,
+      "below_threshold": 2
+    },
+    {
+      "repo": "appwrite",
+      "commit": "8791964e",
+      "diff_chars": 39234,
+      "prefilter_skipped_llm": true,
+      "skipped_reason": "pre-filter removed all files (exclude, out_of_scope)",
+      "llm_called": false,
+      "semantic_flags": [],
+      "above_threshold": 0,
+      "below_threshold": 0
+    },
+    {
+      "repo": "appwrite",
+      "commit": "36ab95f1",
+      "diff_chars": 34223,
+      "prefilter_skipped_llm": false,
+      "skipped_reason": null,
+      "llm_called": true,
+      "semantic_flags": [
+        {
+          "description": "The 'user' field in the connected payload has changed from a sanitized version to potentially null, affecting its nullability.",
+          "change_type": "nullability",
+          "affected_fields": [
+            "user"
+          ],
+          "confidence": 0.9,
+          "evidence": "Changed from 'sanitizedUser' to 'user', where 'sanitizedUser' could be null and 'user' can also be null.",
+          "auto_act": true
+        },
+        {
+          "description": "The updateStats function now requires an additional parameter 'payloadJson', which changes the expected input and may affect how stats are calculated.",
+          "change_type": "other",
+          "affected_fields": [
+            "updateStats"
+          ],
+          "confidence": 0.8,
+          "evidence": "The function signature changed from 'updateStats(string $projectId, ?string $teamId)' to 'updateStats(string $projectId, ?string $teamId, string $payloadJson)'.",
+          "auto_act": true
+        },
+        {
+          "description": "The logic for subscribing to a project has changed, specifically the condition under which the subscription occurs, which may affect the expected behavior.",
+          "change_type": "other",
+          "affected_fields": [
+            "subscription logic"
+          ],
+          "confidence": 0.7,
+          "evidence": "The condition for subscribing has been simplified, potentially altering the subscription behavior.",
+          "auto_act": false
+        }
+      ],
+      "above_threshold": 2,
+      "below_threshold": 1
+    }
+  ]
+}

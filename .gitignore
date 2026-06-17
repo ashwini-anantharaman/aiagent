@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+web/ui/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Cloned eval repos (re-clone locally; see eval/repos.txt)
+eval/semantic_work/
+eval/work/
+
+# Local scan output (regenerable)
+output/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

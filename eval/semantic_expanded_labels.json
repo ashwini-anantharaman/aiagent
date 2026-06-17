@@ -1,0 +1,14 @@
+{
+  "method": "manual review of each flag against diff + contract-surface context",
+  "labels": {
+    "1": "FP", "2": "TP", "3": "TP", "4": "FP", "5": "TP", "6": "TP", "7": "TP", "8": "TP",
+    "9": "TP", "10": "TP", "11": "TP", "12": "FP", "13": "TP", "14": "TP", "15": "TP", "16": "TP",
+    "17": "TP", "18": "TP", "19": "FP", "20": "TP", "21": "TP", "22": "TP", "23": "TP",
+    "24": "FP", "25": "TP", "26": "TP", "27": "FP", "28": "FP", "29": "TP", "30": "FP",
+    "31": "FP", "32": "TP", "33": "TP", "34": "FP", "35": "TP", "36": "FP", "37": "FP",
+    "38": "FP", "39": "TP", "40": "TP", "41": "FP", "42": "FP", "43": "FP", "44": "FP",
+    "45": "FP", "46": "TP", "47": "FP", "48": "FP", "49": "FP", "50": "FP", "51": "FP",
+    "52": "FP", "53": "FP", "54": "TP", "55": "FP", "56": "FP"
+  },
+  "notes": "FP = internal telemetry/stats, implementation ordering, doc-only, or method renames not visible on HTTP contract. TP = published field nullability/shape/enum/default change clients could rely on."
+}
